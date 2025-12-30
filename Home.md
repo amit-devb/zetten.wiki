@@ -147,11 +147,11 @@ It is a small execution tool.
 
 # Getting Started
 
-- [Installation](Installation)
-- [Configuration](Configuration)
-- [Commands](Commands)
-- [CI Usage](CI-Usage)
-- [Troubleshooting](Troubleshooting)
+- [Installation](https://github.com/amit-devb/zetten/wiki/Installation)
+- [Configuration](https://github.com/amit-devb/zetten/wiki/Configuration)
+- [Commands](https://github.com/amit-devb/zetten/wiki/Commands)
+- [CI Usage](https://github.com/amit-devb/zetten/wiki/CI-Usage)
+- [Troubleshooting](https://github.com/amit-devb/zetten/wiki/Troubleshooting)
 
 ---
 
