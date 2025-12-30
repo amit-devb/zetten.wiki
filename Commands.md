@@ -12,6 +12,14 @@ zetten run lint test
 - Stops on first failure
 ---
 
+### Initiate Zetten
+```bash
+zetten init
+```
+Either you create your config in `pyproject.toml` or you type the above command, to initiate zetten.
+
+---
+
 ### zetten watch
 Re-run tasks when inputs change.
 ```bash
@@ -49,21 +57,6 @@ zetten doctor
 - Does not execute tasks
 - Has no side effects
 - Explains detected problems
-
----
-
-### CI Usage
-Zetten behaves the same locally and in CI.
-The code behaviour - 
-- `0` — all tasks succeeded
-- `1` — task failure
-- `2` — user error
-- `3` — internal error
-
-- Deterministic
-- Minimal
-- Human-readable
-- CI-safe
 
 ---
 
