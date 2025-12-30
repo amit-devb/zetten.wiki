@@ -1,4 +1,3 @@
-### CI Usage
 Zetten behaves the same locally and in CI.
 The code behaviour - 
 - `0` — all tasks succeeded
